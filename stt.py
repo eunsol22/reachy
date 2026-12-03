@@ -5,7 +5,7 @@ SAMPLE_RATE = 16000
 DURATION = 5
 
 model = WhisperModel(
-    "base",
+    "small",
     device="cpu",
     compute_type="int8"
 )
