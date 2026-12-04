@@ -1,14 +1,13 @@
 import os
 import requests
-
+from regions import get_region_coordinates
 from datetime import datetime, timedelta
 from dotenv import load_dotenv
 
 load_dotenv()
 
 API_KEY = os.getenv("WEATHER_API_KEY")
-NX = os.getenv("WEATHER_NX")
-NY = os.getenv("WEATHER_NY")
+DEFAULT_REGION = os.getenv("WEATHER_REGION", "서울")
 
 URL = (
     "https://apis.data.go.kr/1360000/"
@@ -72,7 +71,22 @@ def recommend_umbrella(pop):
 
 
 # 실제 날씨 조회
-def get_weather():
+def get_weather(region=None):
+
+    # 지역을 말하지 않은 경우 기본 지역 사용
+    if region is None:
+
+        region = DEFAULT_REGION
+
+    coordinates = get_region_coordinates(region)
+
+    if coordinates is None:
+        return f"{region} 지역의 좌표 정보가 없어요."
+
+    nx, ny = coordinates
+
+    print(f"[WEATHER] 조회 지역: {region}")
+    print(f"[WEATHER] 격자 좌표: {nx}, {ny}")
 
     base_date, base_time = get_base_datetime()
 
@@ -83,8 +97,8 @@ def get_weather():
         "dataType": "JSON",
         "base_date": base_date,
         "base_time": base_time,
-        "nx": NX,
-        "ny": NY
+        "nx": nx,
+        "ny": ny
     }
 
     try:
@@ -156,11 +170,11 @@ def get_weather():
             sky = "소나기"
 
         return (
-            f"서울 기준 {nearest_time.hour}시 예보를 알려드릴게요. "
-            f"기온은 {temp:g}도이고 날씨는 {sky}입니다. "
-            f"강수확률은 {pop}퍼센트예요. "
-            f"{recommend_clothes(temp)}를 추천해요. "
-            f"{recommend_umbrella(pop)}"
+        f"{region} 기준 {nearest_time.hour}시 예보를 알려드릴게요. "
+        f"기온은 {temp:g}도이고 날씨는 {sky}입니다. "
+        f"강수확률은 {pop}퍼센트예요. "
+        f"{recommend_clothes(temp)}를 추천해요. "
+        f"{recommend_umbrella(pop)}"
         )
 
     except (
