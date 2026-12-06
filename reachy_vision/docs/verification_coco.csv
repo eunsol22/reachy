@@ -1,0 +1,85 @@
+﻿id,label,expected,actual,outcome,ms
+000000154213,Scissors,가위,가위,correct,433.4
+000000546826,Scissors,가위,가위,correct,364.1
+000000251824,Scissors,가위,가위,correct,420.5
+000000099024,Scissors,가위,가위,correct,389.8
+000000005001,Scissors,가위,,miss,383.0
+000000340930,Scissors,가위,가위,correct,339.8
+000000161008,Scissors,가위,가위,correct,392.9
+000000348012,Scissors,가위,가위,correct,363.3
+000000500716,Scissors,가위,,miss,398.2
+000000562843,Scissors,가위,,miss,439.1
+000000351096,Scissors,가위,가위,correct,379.3
+000000419098,Scissors,가위,가위,correct,494.1
+000000297562,Scissors,가위,,miss,409.8
+000000357501,Scissors,가위,가위,correct,360.4
+000000324715,Scissors,가위,가위,correct,465.6
+000000255483,Scissors,가위,,miss,452.9
+000000267537,Umbrella,우산,,miss,485.4
+000000313588,Umbrella,우산,우산,correct,480.5
+000000382743,Umbrella,우산,,miss,482.7
+000000402774,Umbrella,우산,우산,correct,500.6
+000000377239,Umbrella,우산,우산,correct,451.7
+000000286553,Umbrella,우산,,miss,517.9
+000000407943,Umbrella,우산,,miss,504.0
+000000255536,Umbrella,우산,우산,correct,440.1
+000000416991,Umbrella,우산,,miss,416.6
+000000107226,Umbrella,우산,우산,correct,459.7
+000000231088,Umbrella,우산,우산,correct,601.9
+000000496854,Umbrella,우산,우산,correct,772.4
+000000177861,Umbrella,우산,우산,correct,668.9
+000000339823,Umbrella,우산,우산,correct,664.9
+000000121506,Umbrella,우산,,miss,592.7
+000000161032,Umbrella,우산,우산,correct,566.5
+000000020553,Umbrella,우산,,miss,405.5
+000000535608,Umbrella,우산,우산,correct,374.9
+000000540466,Umbrella,우산,우산,correct,399.1
+000000557672,Umbrella,우산,우산,correct,591.5
+000000500211,Umbrella,우산,,miss,509.5
+000000287649,Book,,,reject,401.1
+000000379842,Book,,,reject,362.5
+000000455301,Book,,,reject,336.6
+000000278463,Book,,,reject,299.6
+000000529762,Book,,,reject,380.6
+000000542776,Book,,,reject,405.4
+000000484351,Book,,,reject,384.1
+000000480936,Book,,,reject,443.1
+000000222299,Book,,,reject,462.6
+000000172617,Book,,,reject,426.0
+000000215778,Book,,,reject,435.9
+000000097994,Book,,,reject,439.6
+000000326970,Book,,,reject,412.7
+000000058111,Book,,,reject,431.6
+000000025603,Book,,,reject,465.5
+000000396729,Book,,,reject,420.6
+000000061333,Book,,,reject,434.8
+000000553664,Book,,,reject,545.5
+000000346968,Book,,,reject,553.1
+000000120853,Mobile phone,,,reject,531.7
+000000439773,Mobile phone,,,reject,490.4
+000000216277,Mobile phone,,,reject,415.2
+000000450686,Mobile phone,,,reject,343.0
+000000146489,Mobile phone,,,reject,431.3
+000000343706,Mobile phone,,,reject,444.5
+000000345356,Mobile phone,,,reject,380.4
+000000052413,Mobile phone,,,reject,402.0
+000000112997,Mobile phone,,,reject,419.4
+000000546626,Mobile phone,,,reject,413.1
+000000332570,Mobile phone,,,reject,315.5
+000000579655,Mobile phone,,,reject,281.5
+000000076416,Mobile phone,,,reject,343.3
+000000214869,Mobile phone,,,reject,390.0
+000000180878,Mobile phone,,,reject,415.2
+000000446207,Mobile phone,,,reject,490.0
+000000300039,Mobile phone,,,reject,446.6
+000000493334,Mobile phone,,,reject,459.5
+000000245576,Mobile phone,,,reject,430.8
+000000376322,Mobile phone,,,reject,363.5
+000000160666,Toothbrush,,,reject,398.3
+000000241319,Toothbrush,,,reject,373.9
+000000521405,Toothbrush,,,reject,398.8
+000000311394,Toothbrush,,,reject,309.3
+000000175251,Toothbrush,,,reject,320.8
+000000544519,Toothbrush,,,reject,386.4
+000000324614,Toothbrush,,,reject,355.4
+000000560474,Toothbrush,,,reject,387.2

@@ -1,0 +1,237 @@
+﻿id,label,expected,actual,outcome,ms
+4b523b5b89444fcf,Book,,,reject,488.4
+55d391da105421e9,Book,,,reject,628.6
+dacff59f9391a87b,Book,,,reject,640.1
+c80e081e169fd977,Book,,,reject,598.0
+caec78807407ad5f,Book,,,reject,523.9
+1cd9ac0169ec7df0,Book,,,reject,502.3
+ba965d3fd74e1e61,Book,,,reject,471.5
+db124081108638ea,Book,,,reject,620.1
+310192cb7c99bd11,Scissors,가위,가위,correct,580.7
+22009267df1eef43,Umbrella,우산,,miss,524.6
+9ce6de026d0a4621,Umbrella,우산,우산,correct,602.3
+6e9ea1a16ef06bee,Umbrella,우산,우산,correct,628.9
+2ae47fa15fea397b,Umbrella,우산,우산,correct,618.6
+e780a9712fc54fd2,Umbrella,우산,우산,correct,565.5
+ebb3973705745056,Umbrella,우산,,miss,564.6
+25f64e9aca8971ea,Umbrella,우산,우산,correct,582.0
+21c952b68141a87e,Umbrella,우산,우산,correct,635.3
+5821c61e6ec9d67a,Bottle,,,reject,584.1
+189a9911f39e9afd,Bottle,,,reject,649.3
+bf9fb499b6e991ab,Bottle,,,reject,504.2
+3cedf0b8a8e5abf5,Bottle,,,reject,549.8
+e7ff04aefb2cc102,Bottle,,,reject,478.3
+47b56f870752e1c2,Bottle,,,reject,493.2
+4b1d8b33030b1706,Bottle,,,reject,448.7
+e51e3156ed41b3a8,Bottle,,,reject,484.4
+b0b4407a9ec06def,Bottle,,,reject,451.0
+1f6886454432c317,Bottle,,,reject,454.6
+739f06c22d1f1edb,Bottle,,,reject,454.9
+06a4a9b49707a673,Bottle,,,reject,503.4
+2ca98d21a076b2ce,Bottle,,,reject,558.1
+910796da8a49348e,Bottle,,,reject,660.8
+c264f4ac854e66eb,Bottle,,,reject,472.3
+0d24b635e58e9dc0,Bottle,,,reject,581.0
+41252915ac13a574,Bottle,,,reject,633.7
+676b3350d3fb8061,Bottle,,,reject,524.6
+00a36f96e31731c4,Bottle,,,reject,547.5
+a5dc9b8e19130d1e,Bottle,,,reject,563.3
+0acfa779589204bf,Bottle,,,reject,546.8
+dd42197939e82d8c,Bottle,,,reject,574.1
+efd4cbed58c62a88,Bottle,,,reject,577.2
+f32c09e16027b9be,Bottle,,,reject,577.0
+bb33be1dbb069801,Tin can,,,reject,580.1
+1f39eebfe743a820,Tin can,,,reject,601.3
+30a3c8d8c648be4f,Tin can,,,reject,546.2
+77331226852edc80,Tin can,,,reject,541.0
+eadc34667bc846bc,Tin can,,,reject,471.1
+c3b7b259188f3f88,Tin can,,,reject,544.0
+1b2caa903ca364a0,Tin can,,,reject,598.3
+0804e479f3848a5a,Tin can,,,reject,586.6
+f2502da756e59e5f,Tin can,,,reject,462.3
+f1f7ff1db85041ce,Tin can,,,reject,544.7
+13cf6bf7a6614f07,Tin can,,,reject,523.7
+34a492cbd64e7740,Tin can,,,reject,530.5
+c00da4997e251527,Tin can,,,reject,604.4
+c48d437ab7f78af1,Tin can,,,reject,520.4
+4f7d053dae54f52e,Tin can,,,reject,636.3
+0e481ee0c6655eb1,Coffee cup,,,reject,624.5
+d6bdc197b5645e29,Coffee cup,,,reject,650.2
+25d107f1590c1772,Coffee cup,,,reject,478.2
+c506cdf48321ee2e,Coffee cup,,,reject,468.1
+31f4daa0d941dcae,Coffee cup,,,reject,478.8
+cd7f62ec61b117b6,Coffee cup,,,reject,478.1
+eaf012d10410e430,Coffee cup,,,reject,451.2
+42894a81eca95732,Coffee cup,,,reject,460.0
+a358a9eb26b043d3,Coffee cup,,,reject,447.6
+6e64f997d2d451ee,Coffee cup,,,reject,496.5
+1d7929b66a611ea8,Coffee cup,,,reject,478.9
+f81f32c967e41bc6,Coffee cup,,,reject,473.3
+ecf80ecafd6a13b0,Coffee cup,,,reject,460.8
+8fa6dae079de51d8,Coffee cup,,,reject,536.6
+93efde7b40f6e375,Coffee cup,,,reject,531.9
+40d86cb36246475d,Coffee cup,,,reject,470.0
+dcdbabe52cb921f4,Coffee cup,,,reject,529.0
+1de0d03ace1248c5,Coffee cup,,,reject,485.1
+e1ffa13fb120c12b,Coffee cup,,,reject,498.8
+ef87214d8f124297,Coffee cup,,,reject,568.8
+0864de36d6df03db,Coffee cup,,,reject,569.9
+e3847c796a5943b4,Coffee cup,,,reject,463.1
+6c4ad7f5176f72bc,Coffee cup,,,reject,485.5
+1be2707882bb962e,Coffee cup,,,reject,564.0
+18c116997ddb662b,Mug,,,reject,524.1
+c88aa18f9fffa58d,Mug,,,reject,467.0
+780a4baa7c50d6e8,Mug,,,reject,441.3
+34aebaebe39bfaf0,Mug,,,reject,414.1
+b60f5dde413fb23e,Mug,,,reject,471.9
+5e7860330b1ce233,Mug,,,reject,459.2
+182c1f2bfa4b4280,Mug,,,reject,446.6
+8f1ea5e11dbc40e5,Mug,,,reject,494.5
+ed52f03ad1a8ef84,Mug,,,reject,473.5
+800ee74da18e4ed4,Mug,,,reject,478.1
+8d279daa12ffc691,Mug,,,reject,476.6
+a32e3afe08e4a238,Mug,,,reject,532.7
+d0bbfdd40af35fcc,Mug,,,reject,499.2
+6bcfd656708d25e2,Mug,,,reject,471.2
+a234b17c1813407c,Mug,,,reject,532.1
+821ef4fb4ecc71cf,Mobile phone,,,reject,544.1
+a0a856528c99b22f,Mobile phone,,,reject,575.5
+1a08289e9fcda126,Mobile phone,,,reject,449.3
+9e20494f658f6860,Mobile phone,,,reject,470.9
+1f3915bdd8737cd8,Mobile phone,,,reject,572.1
+701f228e7772487f,Mobile phone,,,reject,521.7
+3fcd4d7ee5c3b03d,Mobile phone,,,reject,500.0
+1893009e751e6d21,Mobile phone,,,reject,533.2
+9e98e26668bd22a5,Mobile phone,,,reject,500.8
+48267a57b80319f7,Mobile phone,,,reject,584.1
+f2a857d82894ff0d,Mobile phone,,,reject,494.4
+969d53d50722a485,Mobile phone,,,reject,478.1
+b5ddf87dc57c6301,Mobile phone,,,reject,453.5
+169e92cc01e9e571,Mobile phone,,,reject,448.7
+3e7fbf654acfa213,Mobile phone,,,reject,374.9
+5825bc5eb83d4152,Mobile phone,,,reject,249.7
+999aa811fa77a9fa,Mobile phone,,,reject,316.9
+964093a385a78af5,Mobile phone,,,reject,254.9
+99a5f2675d442461,Mobile phone,,,reject,294.8
+8545bd276f287ca7,Mobile phone,,,reject,239.7
+183025437834c0e0,Mobile phone,,,reject,265.1
+86760f63da399e07,Mobile phone,,,reject,303.3
+5deb90a9218564d0,Mobile phone,,,reject,310.0
+2c79c6e855e43a45,Mobile phone,,,reject,277.6
+1de9f211102093d0,Kitchen knife,,,reject,245.7
+ff93272f1f840260,Kitchen knife,,,reject,241.3
+ca8c48ccc6ac200a,Kitchen knife,,,reject,247.7
+6280218c3acff468,Kitchen knife,,,reject,321.9
+bafd801621510353,Kitchen knife,,,reject,338.4
+575747fa1487a81c,Kitchen knife,,,reject,316.7
+c6a7016c62ecf311,Kitchen knife,,,reject,289.2
+d39a7657907177b7,Kitchen knife,,,reject,276.0
+af403410b6934966,Kitchen knife,,,reject,243.5
+085622859f9b4eb2,Kitchen knife,,,reject,264.7
+b1cae8a8600781c6,Kitchen knife,,,reject,322.0
+bc857cdddd5c152e,Kitchen knife,,,reject,413.0
+9330ef2689faa70d,Kitchen knife,,,reject,372.1
+4b1fc77d58646a7e,Kitchen knife,,,reject,412.9
+8ae2a64b957c4f36,Kitchen knife,,,reject,473.3
+7b1eec52a7a1797b,Kitchen knife,,,reject,418.4
+96da9f2fb6c80b5d,Box,,,reject,405.1
+eb816b440550f451,Box,,,reject,375.1
+04e310af546ec9d0,Box,,,reject,405.1
+9a52929f906f2729,Box,,,reject,403.8
+6d4e234692694cd4,Box,,,reject,410.5
+8f95db78de372fd4,Box,,,reject,429.6
+136486a8ec13f164,Box,,,reject,429.4
+c3585cbb08eac734,Box,,,reject,397.3
+98ba97deb0feb657,Box,,,reject,383.6
+fef817805b4d939b,Box,,,reject,418.1
+da923c37ba25ba5e,Box,,,reject,393.1
+e3f991d2c5cafb5c,Box,,,reject,393.1
+5563f792d702bdbd,Box,,,reject,405.3
+cbd965c5f654426e,Box,,,reject,385.1
+bd07e6458690f347,Box,,,reject,420.6
+90d070d5cbc8dd9a,Box,,,reject,420.1
+92a0a6e90840355f,Box,,,reject,410.6
+29e23996d8976a2b,Box,,,reject,400.7
+93761b495f38db5a,Box,,,reject,398.9
+fa4d75b0728a87cc,Box,,,reject,434.1
+7d19c6655ae82c10,Box,,,reject,360.0
+2a3ab4239291c1f8,Box,,,reject,407.9
+ea37bb8ce97f36d2,Box,,,reject,417.9
+cc687f4313e3fa71,Box,,,reject,407.1
+6a316f2b341bdc0b,Clothing,,,reject,404.6
+e7fe54073a9a84bc,Clothing,,,reject,373.3
+6e949946d679bc8f,Clothing,,,reject,360.5
+7b010d3df34d9dc6,Clothing,,,reject,364.1
+ffeac105c9e17568,Clothing,,,reject,394.9
+756875881f971332,Clothing,,,reject,416.5
+aa47170b86b03223,Clothing,,,reject,379.1
+19d85d98e3a84e43,Clothing,,,reject,396.1
+0543f1b76e391db9,Clothing,,,reject,373.2
+ac712efc22a3adf5,Clothing,,,reject,381.7
+c393e88f5d3914e1,Clothing,,,reject,379.1
+1d6b2c864296ad08,Clothing,,,reject,379.8
+a7682558aafb67b5,Clothing,,,reject,366.5
+d67955f416e553e5,Clothing,,,reject,401.5
+a4eb98dd418e75fe,Clothing,,,reject,354.1
+8a71946844bcd20a,Clothing,,,reject,389.9
+bafdb60c4d5b53b0,Clothing,,,reject,395.2
+3c2187da45aa238e,Clothing,,,reject,450.8
+c7e5f40a0f905e5b,Clothing,,,reject,416.3
+f822704227fcfc5d,Clothing,,,reject,371.3
+bbe0a42e7a110ace,Clothing,,,reject,384.3
+d7c1fb53280ff16b,Clothing,,,reject,364.5
+9036157b782b13e5,Clothing,,,reject,391.9
+a44e624b4dccaed0,Clothing,,,reject,401.7
+09df63bd01367ca3,Screwdriver,,,reject,405.0
+7f79ec8b2e5b0181,Screwdriver,,,reject,409.3
+fb8ca041b19e084d,Wine glass,,,reject,419.5
+1bcc3a294ca5d0fd,Wine glass,,,reject,357.4
+ec63813d808ca086,Wine glass,,,reject,465.0
+ce860ded2f5ef372,Wine glass,,,reject,445.2
+eac1711429685ced,Wine glass,,,reject,405.4
+419e1902dcac2d77,Wine glass,,,reject,389.1
+6c1af88ce6699fbb,Wine glass,,,reject,382.4
+ca7f1c22d5781c58,Wine glass,,,reject,385.1
+58bc2baa1a5ccdfb,Wine glass,,,reject,365.6
+d1cc6bd09f274ad3,Wine glass,,,reject,392.9
+31d8491aa40b6acb,Wine glass,,,reject,429.8
+7290c66c57edfdc5,Wine glass,,,reject,400.0
+b70a978ef4325508,Wine glass,,,reject,1.7
+43f2a4b7197637ff,Wine glass,,,reject,359.2
+65811e5dc50f89e2,Wine glass,,,reject,382.8
+1220e474e709cdf1,Wine glass,,,reject,407.0
+a334fe888f3ac5e5,Wine glass,,,reject,406.1
+b053b1f12641af60,Wine glass,,,reject,429.6
+8297ce560e5df319,Wine glass,,,reject,440.8
+3ba5380490084697,Wine glass,,,reject,450.0
+d41fcf855e01eb44,Wine glass,,,reject,430.5
+95798ce02f12b78d,Wine glass,,,reject,413.1
+e36fdd9f3c9c5f5f,Wine glass,,,reject,468.8
+ccbbb3175f571466,Wine glass,,,reject,449.4
+14d65997600bb7cd,Backpack,,,reject,405.4
+b0d8a43b3c65a582,Backpack,,,reject,414.0
+854bbae71c1315f0,Backpack,,,reject,362.4
+9b94a2e364786610,Backpack,,,reject,378.6
+dc747e1d542bf243,Backpack,,,reject,352.2
+19a0aafe6ab92d0e,Backpack,,,reject,367.1
+3184492d5235d598,Backpack,,,reject,396.7
+159c27c3fcf6e267,Backpack,,,reject,427.6
+2edc0212721c4f22,Backpack,,,reject,411.4
+89b1e7d636e0c5f8,Backpack,,,reject,345.6
+7491dc5b881626cd,Backpack,,,reject,481.3
+8caa9569fcd835ad,Backpack,,,reject,428.8
+f46abc3b39b2f1e4,Backpack,,,reject,428.4
+41bf39cbdf4b0a05,Spoon,,,reject,382.8
+e7bfe56ae0a63cee,Spoon,,,reject,360.9
+fa9de6b1c3598680,Spoon,,,reject,373.0
+da63edd808035c0c,Spoon,,,reject,363.5
+0b5b9dc7c5f88bff,Spoon,,,reject,387.6
+0344cade36bbd4f4,Spoon,,,reject,411.9
+20406256853c0e5c,Spoon,,,reject,381.6
+1172ad179f7d27c6,Spoon,,,reject,369.6
+660d9da6ee37e994,Spoon,,,reject,382.7
+e406872285f3aeda,Spoon,,,reject,389.2
+337315fd6034a1d6,Spoon,,,reject,407.1
+02eaecd683dbdb9f,Spoon,,,reject,378.0
+1e6104d5518cb3f9,Spoon,,,reject,411.8
+155600e5f1221f8c,Spoon,,,reject,414.2
