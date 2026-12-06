@@ -20,7 +20,6 @@ def get_base_datetime():
 
     now = datetime.utcnow() + timedelta(hours=9)
 
-    # 데이터 제공 지연을 고려
     target = now - timedelta(minutes=20)
 
     base_times = [2, 5, 8, 11, 14, 17, 20, 23]
@@ -73,7 +72,6 @@ def recommend_umbrella(pop):
 # 실제 날씨 조회
 def get_weather(region=None):
 
-    # 지역을 말하지 않은 경우 기본 지역 사용
     if region is None:
 
         region = DEFAULT_REGION

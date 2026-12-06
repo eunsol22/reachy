@@ -53,15 +53,15 @@ def classify_intent(user_text):
             {
                 "role": "system",
                 "content": """
-사용자의 요청을 분류하세요.
+                 사용자의 요청을 분류하세요.
 
-WEATHER:
-날씨, 기온, 비, 눈, 우산,
-외출 시 옷차림에 관한 질문
+                 WEATHER:
+                    날씨, 기온, 비, 눈, 우산,
+                    외출 시 옷차림에 관한 질문
 
-CHAT:
-그 외 일반적인 대화
-"""
+                 CHAT:
+                 그 외 일반적인 대화
+                """
             },
             {
                 "role": "user",
@@ -87,3 +87,41 @@ CHAT:
     )
 
     return result["intent"]
+
+def extract_location(text):
+
+    response = ollama.chat(
+        model=MODEL,
+        messages=[
+            {
+                "role": "system",
+                "content": (
+                    "사용자 문장에서 날씨를 조회하려는 "
+                    "지역명 또는 장소명만 추출해.\n"
+                    "지역의 시, 구, 동 정보를 생략하지 마.\n"
+                    "지역명이 없다면 NONE을 반환해.\n"
+                    "설명 없이 지역명만 반환해.\n"
+                    "지역명을 임의로 추측하지 마.\n"
+                    "예시:\n"
+                    "용인시 보정동 날씨 알려줘 → 용인시 보정동\n"
+                    "강남역은 지금 추워? → 강남역\n"
+                    "오늘 날씨 알려줘 → NONE"
+                )
+            },
+            {
+                "role": "user",
+                "content": text
+            }
+        ],
+        think=False,
+        options={
+            "temperature": 0
+        }
+    )
+
+    location = response["message"]["content"].strip()
+
+    if location.upper() == "NONE":
+        return None
+
+    return location
