@@ -75,14 +75,3 @@ python -m pip install -e ".[voice]"
 로봇 제스처 기능 사용 시 추가 설치:
 
 python -m pip install -e ".[robot]"
-
-API 키 발급
-
-1. 식품안전나라 API
-
-식품안전나라 API 키 발급 https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01
-환경 변수 FOODSAFETY_API_KEY에 설정
-
-2. OpenAI API
-
-API 키 발급 후 환경 변수 OPENAI_API_KEY에 설정
