@@ -1,0 +1,171 @@
+﻿file,label,status,yolo,final,item,correct,speech
+../comp_test/cardboard/cardboard179.jpg,cardboard,unclear,sticky notes,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard302.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard291.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard333.jpg,cardboard,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard372.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard365.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard382.jpg,cardboard,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard128.jpg,cardboard,mixed,,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard148.jpg,cardboard,mixed,book,cardboard,종이 상자,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard43.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard71.jpg,cardboard,unclear,umbrella,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard97.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard245.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard27.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard286.jpg,cardboard,mixed,cotton swab box,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard99.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard10.jpg,cardboard,ok,wine bottle,glass,유리병,False,"유리병은 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요. 담배꽁초 같은 건 넣지 말고, 깨지지 않게 조심해서 내놓아 주세요."
+../comp_test/cardboard/cardboard102.jpg,cardboard,ok,laptop,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard345.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard337.jpg,cardboard,mixed,corrugated cardboard,cardboard,종이 상자,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard19.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard191.jpg,cardboard,unclear,plastic toy,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard49.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard381.jpg,cardboard,ok,styrofoam,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard24.jpg,cardboard,ok,,cardboard,종이 상자,True,골판지로 된 물건 같아요. 종이류로 분리배출하면 돼요. 테이프 같은 다른 재질은 떼어 주세요.
+../comp_test/cardboard/cardboard316.jpg,cardboard,mixed,,cardboard,종이 상자,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard163.jpg,cardboard,mixed,vase,trash,재활용이 어려운 품목,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/cardboard/cardboard377.jpg,cardboard,unclear,,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard171.jpg,cardboard,unclear,styrofoam,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/cardboard/cardboard111.jpg,cardboard,mixed,,cardboard,종이 상자,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass74.jpg,glass,ok,styrofoam,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass385.jpg,glass,ok,yogurt cup,plastic,플라스틱 컵,False,플라스틱 컵은 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요. 라벨처럼 다른 재질이 붙어 있으면 떼어 주세요.
+../comp_test/glass/glass242.jpg,glass,mixed,,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass150.jpg,glass,mixed,plate,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass359.jpg,glass,unclear,,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass488.jpg,glass,ok,,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass275.jpg,glass,unclear,paper bag,glass,유리병,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass109.jpg,glass,mixed,plastic wrap,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass58.jpg,glass,ok,,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass5.jpg,glass,mixed,clock,glass,유리병,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass401.jpg,glass,ok,apple,plastic,플라스틱,False,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass313.jpg,glass,unclear,vase,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass259.jpg,glass,ok,corrugated cardboard,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass75.jpg,glass,unclear,,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass18.jpg,glass,ok,,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass322.jpg,glass,mixed,,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass27.jpg,glass,mixed,,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass228.jpg,glass,ok,,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass133.jpg,glass,unclear,,glass,유리병,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass141.jpg,glass,ok,corrugated cardboard,plastic,플라스틱,False,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass181.jpg,glass,unclear,,glass,유리병,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass376.jpg,glass,mixed,,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass25.jpg,glass,ok,,glass,유리병,True,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass459.jpg,glass,mixed,,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass400.jpg,glass,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/glass/glass230.jpg,glass,mixed,plastic wrap,glass,유리병,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass320.jpg,glass,mixed,glasses,glass,유리병,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass160.jpg,glass,mixed,plate,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/glass/glass234.jpg,glass,unclear,,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/glass/glass214.jpg,glass,mixed,cup,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/metal/metal406.jpg,metal,mixed,,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/metal/metal358.jpg,metal,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal126.jpg,metal,ok,plastic lid,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal389.jpg,metal,ok,cup,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal301.jpg,metal,ok,metal lid,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal87.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal259.jpg,metal,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal13.jpg,metal,unclear,,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal140.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal373.jpg,metal,ok,metal lid,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal90.jpg,metal,ok,shoe,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal260.jpg,metal,ok,clock,metal,시계,,시계는 종량제 봉투에 담을 수 없는 경우 대형폐기물로 처리랑 건전지는 분리해서 전용 수거함으로 버려 주세요.
+../comp_test/metal/metal235.jpg,metal,unclear,,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal273.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal386.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal167.jpg,metal,ok,plastic lid,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal9.jpg,metal,unclear,,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal103.jpg,metal,mixed,plastic wrap,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/metal/metal93.jpg,metal,ok,bottle,plastic,페트병,False,페트병은 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요. 라벨이랑 뚜껑은 되도록 떼어서 따로 버려 주세요.
+../comp_test/metal/metal11.jpg,metal,ok,cat,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal369.jpg,metal,ok,cup,metal,컵,,"컵은 재질에 따라 달라요. 도자기·유리 컵은 불연성 쓰레기로, 금속·비금속 컵은 고철로, 플라스틱컵은 플라스틱류로 버려 주세요."
+../comp_test/metal/metal364.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal173.jpg,metal,ok,vase,glass,꽃병,,꽃병은 불연성폐기물로 버리거나 재질에 맞게 버려 주세요.
+../comp_test/metal/metal174.jpg,metal,ok,wine bottle,glass,유리병,False,유리로 된 물건 같아요. 유리병류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal184.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal53.jpg,metal,ok,,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal217.jpg,metal,ok,bowl,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/metal/metal331.jpg,metal,unclear,knife,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal160.jpg,metal,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/metal/metal388.jpg,metal,ok,plastic wrap,metal,금속캔,True,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/paper/paper138.jpg,paper,ok,,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper124.jpg,paper,ok,,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper263.jpg,paper,mixed,clear plastic bottle,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper362.jpg,paper,unclear,,trash,재활용이 어려운 품목,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper216.jpg,paper,unclear,,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper153.jpg,paper,ok,book,paper,책,True,책은 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요. 스프링 같은 다른 재질은 떼어 주세요.
+../comp_test/paper/paper243.jpg,paper,unclear,metal lid,trash,재활용이 어려운 품목,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper592.jpg,paper,unclear,,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper357.jpg,paper,ok,,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper456.jpg,paper,mixed,envelope,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper379.jpg,paper,ok,book,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper526.jpg,paper,ok,book,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper390.jpg,paper,unclear,,metal,금속캔,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper61.jpg,paper,unclear,,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper109.jpg,paper,unclear,sticky notes,paper,종이,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper310.jpg,paper,unclear,envelope,cardboard,종이 상자,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper8.jpg,paper,mixed,,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper122.jpg,paper,mixed,,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper338.jpg,paper,ok,,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper359.jpg,paper,ok,,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper232.jpg,paper,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/paper/paper378.jpg,paper,ok,styrofoam,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper235.jpg,paper,mixed,book,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper535.jpg,paper,mixed,,cardboard,종이 상자,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper528.jpg,paper,mixed,,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper78.jpg,paper,ok,book,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper94.jpg,paper,mixed,scissors,paper,종이,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/paper/paper396.jpg,paper,ok,styrofoam,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/paper/paper148.jpg,paper,unclear,apple,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/paper/paper435.jpg,paper,ok,toy,paper,종이,True,종이로 된 물건 같아요. 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요.
+../comp_test/plastic/plastic479.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic293.jpg,plastic,ok,bottle,plastic,페트병,True,페트병은 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요. 라벨이랑 뚜껑은 되도록 떼어서 따로 버려 주세요.
+../comp_test/plastic/plastic90.jpg,plastic,ok,takeout food container,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic97.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic436.jpg,plastic,mixed,plastic toy,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/plastic/plastic373.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic418.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic304.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic441.jpg,plastic,mixed,metal lid,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/plastic/plastic24.jpg,plastic,ok,bowl,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic385.jpg,plastic,ok,plastic wrap,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic324.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic102.jpg,plastic,ok,cup noodles,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic367.jpg,plastic,ok,cell phone,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic204.jpg,plastic,unclear,,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/plastic/plastic9.jpg,plastic,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic167.jpg,plastic,mixed,,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/plastic/plastic199.jpg,plastic,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic245.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic435.jpg,plastic,ok,corrugated cardboard,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic86.jpg,plastic,unclear,plastic wrap,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/plastic/plastic359.jpg,plastic,mixed,takeout food container,metal,금속캔,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/plastic/plastic371.jpg,plastic,unclear,snack bag,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/plastic/plastic392.jpg,plastic,ok,laptop,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic214.jpg,plastic,ok,shoe,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic284.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/plastic/plastic109.jpg,plastic,ok,book,paper,책,False,책은 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요. 스프링 같은 다른 재질은 떼어 주세요.
+../comp_test/plastic/plastic10.jpg,plastic,unclear,sticky notes,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/plastic/plastic259.jpg,plastic,mixed,,glass,유리병,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/plastic/plastic316.jpg,plastic,ok,,plastic,플라스틱,True,플라스틱으로 된 물건 같아요. 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/trash/trash40.jpg,trash,unclear,,glass,유리병,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/trash/trash89.jpg,trash,mixed,,trash,재활용이 어려운 품목,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/trash/trash85.jpg,trash,ok,book,paper,책,False,책은 종이류로 분리배출하면 돼요. 젖지 않게 반듯하게 펴서 쌓은 다음 끈으로 묶어 주세요. 스프링 같은 다른 재질은 떼어 주세요.
+../comp_test/trash/trash74.jpg,trash,ok,,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash101.jpg,trash,ok,styrofoam,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash86.jpg,trash,ok,bottle,plastic,페트병,False,페트병은 플라스틱류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요. 라벨이랑 뚜껑은 되도록 떼어서 따로 버려 주세요.
+../comp_test/trash/trash62.jpg,trash,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.
+../comp_test/trash/trash106.jpg,trash,ok,corrugated cardboard,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash107.jpg,trash,mixed,,plastic,플라스틱,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/trash/trash31.jpg,trash,ok,,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash117.jpg,trash,unclear,,trash,재활용이 어려운 품목,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/trash/trash25.jpg,trash,ok,vase,trash,꽃병,,꽃병은 불연성폐기물로 버리거나 재질에 맞게 버려 주세요.
+../comp_test/trash/trash108.jpg,trash,mixed,book,trash,재활용이 어려운 품목,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/trash/trash92.jpg,trash,unclear,bowl,plastic,플라스틱,,"뭔지 잘 모르겠어요. 물건을 화면 가운데에 가까이 보여 주시거나, 이름을 말해 주시면 버리는 방법을 알려 드릴게요."
+../comp_test/trash/trash130.jpg,trash,ok,book,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash8.jpg,trash,ok,corrugated cardboard,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash30.jpg,trash,mixed,,trash,재활용이 어려운 품목,,여러 재질이 섞인 물건 같아요. 되도록 재질별로 나눠서 각각 분리배출해 주세요. 나누기 어려우면 종량제 봉투에 버려 주세요.
+../comp_test/trash/trash104.jpg,trash,ok,,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash67.jpg,trash,ok,corrugated cardboard,trash,재활용이 어려운 품목,True,재활용이 어려운 물건 같아요. 종량제 봉투에 버려 주세요. 여러 재질이 섞여 있으면 되도록 재질별로 나눠서 분리배출해 주세요.
+../comp_test/trash/trash66.jpg,trash,ok,,metal,금속캔,False,금속으로 된 물건 같아요. 캔류로 분리배출하면 돼요. 안을 비우고 물로 한 번 헹궈 주세요.

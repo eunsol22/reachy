@@ -1,0 +1,115 @@
+﻿source,id,label,expected,prior_name,new_name,prior_outcome,new_outcome,prior_ms,new_ms
+Open Images,5821c61e6ec9d67a,Bottle,병/유리병/페트병/플라스틱병,,,miss,miss,1214.9,1084.7
+Open Images,189a9911f39e9afd,Bottle,병/유리병/페트병/플라스틱병,,,miss,miss,920.2,1003.1
+Open Images,bf9fb499b6e991ab,Bottle,병/유리병/페트병/플라스틱병,,,miss,miss,829.6,987.2
+Open Images,3cedf0b8a8e5abf5,Bottle,병/유리병/페트병/플라스틱병,,,miss,miss,902.0,926.0
+Open Images,e7ff04aefb2cc102,Bottle,병/유리병/페트병/플라스틱병,,,miss,miss,829.5,959.8
+Open Images,47b56f870752e1c2,Bottle,병/유리병/페트병/플라스틱병,병,병,correct,correct,948.7,1095.1
+Open Images,4b1d8b33030b1706,Bottle,병/유리병/페트병/플라스틱병,병,병,correct,correct,1036.8,1078.0
+Open Images,e51e3156ed41b3a8,Bottle,병/유리병/페트병/플라스틱병,와인잔,와인잔,wrong,wrong,372.9,428.6
+Open Images,bb33be1dbb069801,Tin can,캔,캔,캔,correct,correct,859.6,949.9
+Open Images,1f39eebfe743a820,Tin can,캔,캔,캔,correct,correct,806.7,781.5
+Open Images,30a3c8d8c648be4f,Tin can,캔,컵,캔,wrong,correct,808.9,913.8
+Open Images,77331226852edc80,Tin can,캔,페트병,페트병,wrong,wrong,818.9,818.1
+Open Images,eadc34667bc846bc,Tin can,캔,,,miss,miss,812.1,1037.0
+Open Images,c3b7b259188f3f88,Tin can,캔,캔,캔,correct,correct,910.8,822.7
+Open Images,1b2caa903ca364a0,Tin can,캔,텀블러,텀블러,wrong,wrong,909.9,926.2
+Open Images,0804e479f3848a5a,Tin can,캔,캔,캔,correct,correct,983.6,885.3
+Open Images,0e481ee0c6655eb1,Coffee cup,머그컵/컵,컵,컵,correct,correct,897.7,1020.6
+Open Images,d6bdc197b5645e29,Coffee cup,머그컵/컵,,,miss,miss,1375.4,1358.7
+Open Images,25d107f1590c1772,Coffee cup,머그컵/컵,컵,컵,correct,correct,1343.5,1333.8
+Open Images,c506cdf48321ee2e,Coffee cup,머그컵/컵,컵,컵,correct,correct,1422.9,1573.2
+Open Images,31f4daa0d941dcae,Coffee cup,머그컵/컵,컵,컵,correct,correct,913.7,953.8
+Open Images,cd7f62ec61b117b6,Coffee cup,머그컵/컵,컵,컵,correct,correct,842.8,951.3
+Open Images,eaf012d10410e430,Coffee cup,머그컵/컵,컵,컵,correct,correct,1301.3,1537.3
+Open Images,42894a81eca95732,Coffee cup,머그컵/컵,컵,컵,correct,correct,840.6,855.4
+Open Images,18c116997ddb662b,Mug,머그컵/컵,,,miss,miss,728.6,944.9
+Open Images,c88aa18f9fffa58d,Mug,머그컵/컵,컵,컵,correct,correct,920.5,1035.0
+Open Images,780a4baa7c50d6e8,Mug,머그컵/컵,컵,컵,correct,correct,1284.6,1529.8
+Open Images,34aebaebe39bfaf0,Mug,머그컵/컵,컵,컵,correct,correct,831.6,911.4
+Open Images,b60f5dde413fb23e,Mug,머그컵/컵,컵,컵,correct,correct,1489.2,1525.2
+Open Images,5e7860330b1ce233,Mug,머그컵/컵,컵,컵,correct,correct,1435.6,1531.8
+Open Images,182c1f2bfa4b4280,Mug,머그컵/컵,컵,컵,correct,correct,914.8,980.1
+Open Images,8f1ea5e11dbc40e5,Mug,머그컵/컵,컵,컵,correct,correct,911.7,1076.7
+Open Images,1de9f211102093d0,Kitchen knife,,포크,포크,wrong,wrong,452.0,474.0
+Open Images,ff93272f1f840260,Kitchen knife,,,,reject,reject,938.2,1039.9
+Open Images,ca8c48ccc6ac200a,Kitchen knife,,,,reject,reject,884.1,1031.4
+Open Images,6280218c3acff468,Kitchen knife,,,,reject,reject,948.4,887.7
+Open Images,bafd801621510353,Kitchen knife,,,,reject,reject,1075.0,1209.1
+Open Images,575747fa1487a81c,Kitchen knife,,,,reject,reject,823.6,1097.2
+Open Images,c6a7016c62ecf311,Kitchen knife,,,,reject,reject,857.6,917.6
+Open Images,d39a7657907177b7,Kitchen knife,,,,reject,reject,779.8,885.9
+Open Images,96da9f2fb6c80b5d,Box,상자,,상자,miss,correct,842.8,913.5
+Open Images,eb816b440550f451,Box,상자,,상자,miss,correct,754.1,806.1
+Open Images,04e310af546ec9d0,Box,상자,,상자,miss,correct,734.3,817.5
+Open Images,9a52929f906f2729,Box,상자,,상자,miss,correct,818.5,827.9
+Open Images,6d4e234692694cd4,Box,상자,,상자,miss,correct,885.7,834.5
+Open Images,8f95db78de372fd4,Box,상자,,상자,miss,correct,860.5,782.8
+Open Images,136486a8ec13f164,Box,상자,,상자,miss,correct,847.0,837.1
+Open Images,c3585cbb08eac734,Box,상자,,상자,miss,correct,832.0,784.4
+Open Images,6a316f2b341bdc0b,Clothing,,,,reject,reject,839.3,962.7
+Open Images,e7fe54073a9a84bc,Clothing,,,,reject,reject,872.7,973.5
+Open Images,6e949946d679bc8f,Clothing,,,,reject,reject,858.4,932.3
+Open Images,7b010d3df34d9dc6,Clothing,,,,reject,reject,970.2,877.0
+Open Images,ffeac105c9e17568,Clothing,,,,reject,reject,811.3,859.3
+Open Images,756875881f971332,Clothing,,,,reject,reject,800.7,856.0
+Open Images,aa47170b86b03223,Clothing,,,,reject,reject,838.4,867.0
+Open Images,19d85d98e3a84e43,Clothing,,,,reject,reject,819.4,869.2
+TACO validation,3825,plastic bottle,병/페트병/플라스틱병,,,miss,miss,797.8,787.6
+TACO validation,3268,plastic bottle,병/페트병/플라스틱병,,,miss,miss,915.8,996.1
+TACO validation,3856,plastic bottle,병/페트병/플라스틱병,,,miss,miss,1244.9,1271.6
+TACO validation,4763,plastic bottle,병/페트병/플라스틱병,,,miss,miss,913.2,833.3
+TACO validation,4284,plastic bottle,병/페트병/플라스틱병,,,miss,miss,724.4,792.9
+TACO validation,4356,plastic bottle,병/페트병/플라스틱병,,,miss,miss,704.9,809.0
+TACO validation,2977,plastic bottle,병/페트병/플라스틱병,,,miss,miss,726.3,771.4
+TACO validation,3426,plastic bottle,병/페트병/플라스틱병,,,miss,miss,696.2,774.4
+TACO validation,218,plastic bottle,병/페트병/플라스틱병,,,miss,miss,725.1,747.7
+TACO validation,2514,plastic bottle,병/페트병/플라스틱병,캔,캔,wrong,wrong,1095.8,1026.4
+TACO validation,3935,plastic bottle,병/페트병/플라스틱병,,,miss,miss,739.1,793.9
+TACO validation,3570,plastic bottle,병/페트병/플라스틱병,,,miss,miss,804.9,926.3
+TACO validation,101,glass bottle,병/유리병,,,miss,miss,1258.2,1176.6
+TACO validation,4765,glass bottle,병/유리병,,,miss,miss,724.6,795.4
+TACO validation,626,glass bottle,병/유리병,,,miss,miss,692.2,749.9
+TACO validation,4274,glass bottle,병/유리병,,,miss,miss,695.7,754.7
+TACO validation,2494,glass bottle,병/유리병,,,miss,miss,692.1,865.0
+TACO validation,1,glass bottle,병/유리병,병,병,correct,correct,877.5,861.8
+TACO validation,3006,glass bottle,병/유리병,,유리병,miss,correct,770.9,777.3
+TACO validation,4783,glass bottle,병/유리병,,,miss,miss,740.1,768.8
+TACO validation,4452,glass bottle,병/유리병,,,miss,miss,734.9,749.5
+TACO validation,2249,can,캔,,캔,miss,correct,738.8,790.9
+TACO validation,2559,can,캔,캔,캔,correct,correct,747.4,737.9
+TACO validation,103,can,캔,,캔,miss,correct,720.8,886.0
+TACO validation,2265,can,캔,,,miss,miss,770.7,736.9
+TACO validation,53,can,캔,병,캔,wrong,correct,1109.2,1219.2
+TACO validation,3526,can,캔,,캔,miss,correct,1117.5,1222.0
+TACO validation,249,can,캔,,,miss,miss,718.0,784.4
+TACO validation,4353,can,캔,,,miss,miss,715.7,817.4
+TACO validation,2502,can,캔,병,병,wrong,wrong,1184.9,1279.7
+TACO validation,2257,can,캔,,캔,miss,correct,834.8,900.6
+TACO validation,2575,can,캔,,캔,miss,correct,1150.3,1307.1
+TACO validation,2989,can,캔,,,miss,miss,771.2,810.6
+TACO validation,4779,carton,종이팩,,,miss,miss,798.5,788.9
+TACO validation,3857,carton,종이팩,,,miss,miss,696.1,859.3
+TACO validation,3424,carton,종이팩,,종이팩,miss,correct,820.1,905.5
+TACO validation,509,carton,종이팩,,,miss,miss,713.8,771.0
+TACO validation,3723,carton,종이팩,,,miss,miss,713.2,804.6
+TACO validation,2988,carton,종이팩,,,miss,miss,722.6,736.8
+TACO validation,3118,cup,머그컵/컵,,컵,miss,correct,755.5,821.8
+TACO validation,3699,cup,머그컵/컵,컵,컵,correct,correct,699.9,813.4
+TACO validation,2250,cup,머그컵/컵,,컵,miss,correct,715.9,886.7
+TACO validation,2964,cup,머그컵/컵,,,miss,miss,741.1,766.5
+TACO validation,3004,cup,머그컵/컵,,,miss,miss,700.7,766.0
+TACO validation,4198,cup,머그컵/컵,,컵,miss,correct,693.0,819.0
+TACO validation,196,cup,머그컵/컵,,컵,miss,correct,747.1,863.6
+TACO validation,2965,cup,머그컵/컵,,컵,miss,correct,774.9,882.7
+TACO validation,2493,cup,머그컵/컵,,,miss,miss,798.3,827.0
+TACO validation,2276,cup,머그컵/컵,,,miss,miss,811.2,891.6
+TACO validation,3455,cup,머그컵/컵,,,miss,miss,2.5,1.9
+TACO validation,2687,cup,머그컵/컵,,캔,miss,wrong,778.5,757.2
+TACO validation,3872,cup,머그컵/컵,,컵,miss,correct,777.8,826.8
+TACO validation,3008,cup,머그컵/컵,,컵,miss,correct,781.9,798.2
+TACO validation,3147,cup,머그컵/컵,병,병,wrong,wrong,802.9,929.3
+TACO validation,4361,box,상자,,,miss,miss,813.4,932.1
+TACO validation,700,box,상자,,상자,miss,correct,805.8,778.8
+TACO validation,4594,box,상자,,상자,miss,correct,798.9,788.8
+TACO validation,3649,box,상자,,,miss,miss,741.5,815.9
