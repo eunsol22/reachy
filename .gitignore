@@ -9,4 +9,11 @@ __pycache__/
 *.wav
 *.mp3
 
-.vscode/
+.vscode/__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+/build/
+/dist/
+/data/
