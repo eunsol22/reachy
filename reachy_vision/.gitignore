@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outputs/
+data/items/
+data/web_cards.json
+data/guide/index_*
