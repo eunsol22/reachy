@@ -1,4 +1,12 @@
 .venv/
-.env
+venv/
 __pycache__/
+*.pyc
+
+.env
+.env.*
+
 *.wav
+*.mp3
+
+.vscode/

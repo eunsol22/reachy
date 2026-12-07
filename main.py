@@ -1,9 +1,8 @@
 from reachy_mini import ReachyMini
 from stt import listen
-from llm import chat, classify_intent
 from tts import speak
 from wheather import get_weather
-from regions import extract_region
+from llm import chat, classify_intent, extract_location
 
 from motion import (
     listening,
@@ -63,10 +62,15 @@ def main():
 
                 # 답변 생성
                 if intent == "WEATHER":
-                    region = extract_region(user_text)
+
+                    region = extract_location(user_text)
+
                     print("추출된 지역:", region)
+
                     answer = get_weather(region)
+
                 else:
+
                     answer = chat(user_text)
                 if not answer:
                     answer = "죄송해요. 다시 말씀해 주세요."
