@@ -118,7 +118,6 @@ class VisionService:
 
                         pending = None
 
-                    # 기존 은솔님 미리보기 함수 사용
                     view = preview(
                         frame,
                         self.latest_result,
@@ -254,3 +253,125 @@ class VisionService:
         self.camera.close()
 
         print("웹캠 연결 종료")
+
+    def request(self, text, intent, announce, force_camera=False):
+
+        expected = intent.lower()
+        detected = self.classify(text)
+
+        # 물건 이름만으로 분리배출 안내가 가능한 경우
+        if expected == "recycle" and not force_camera:
+            if detected == "recycle":
+                with self.inference_lock:
+                    result = answer(text, frames=[])
+
+                if result["data"]["status"] == "text_ok":
+                    return result
+
+        # 요청 의도에 맞는 질문 설정
+        if force_camera or detected != expected:
+            request_text = (
+                QUESTION_RECYCLE
+                if expected == "recycle"
+                else QUESTION_VISION
+            )
+        else:
+            request_text = text
+
+        # 음성 안내 먼저 실행
+        announce()
+
+        # 음성 안내가 끝난 후 웹캠 실행
+        if not self.camera.open():
+            raise RuntimeError("웹캠 연결 실패")
+
+        self.running = True
+        self.latest_result = None
+
+        with self.frame_lock:
+            self.frames.clear()
+
+        pending = None
+
+        print("웹캠 연결 성공!")
+        print("Space: 요청한 작업 실행")
+        print("R: 분리배출 안내")
+        print("Q: 웹캠 종료")
+
+        try:
+            cv2.namedWindow(
+                self.window_name,
+                cv2.WINDOW_NORMAL
+            )
+
+            with ThreadPoolExecutor(max_workers=1) as worker:
+
+                while self.running:
+
+                    frame = self.camera.read()
+
+                    if frame is not None:
+                        with self.frame_lock:
+                            self.frames.push(
+                                frame,
+                                time.monotonic()
+                            )
+                    else:
+                        with self.frame_lock:
+                            self.frames.clear()
+
+                    # 인식 완료 시 결과 반환
+                    if pending is not None and pending.done():
+                        return pending.result()
+
+                    # 기존 미리보기 화면 유지
+                    view = preview(
+                        frame,
+                        self.latest_result,
+                        self.busy
+                    )
+
+                    cv2.imshow(
+                        self.window_name,
+                        view
+                    )
+
+                    key = cv2.waitKey(1) & 0xFF
+
+                    # Q, ESC 또는 창 닫기
+                    if (
+                        key in {ord("q"), ord("Q"), 27}
+                        or window_closed(self.window_name)
+                    ):
+                        return None
+
+                    # 인식 실행
+                    if pending is None and frame is not None:
+
+                        # Space: 사용자가 요청한 작업
+                        if key == ord(" "):
+                            pending = worker.submit(
+                                self.respond,
+                                request_text
+                            )
+
+                        # R: 분리배출 안내
+                        elif key in {ord("r"), ord("R")}:
+                            pending = worker.submit(
+                                self.respond,
+                                QUESTION_RECYCLE
+                            )
+
+                    time.sleep(0.03)
+
+        finally:
+
+            self.running = False
+            self.camera.close()
+
+            with self.frame_lock:
+                self.frames.clear()
+
+            cv2.destroyAllWindows()
+
+            print("웹캠 연결 종료")

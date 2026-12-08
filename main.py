@@ -1,10 +1,7 @@
 from reachy_mini import ReachyMini
-
 from stt import listen
 from tts import speak
-
 from wheather import get_weather
-
 from llm import (
     chat,
     classify_intent,
@@ -32,9 +29,6 @@ def main():
 
     try:
 
-        # 웹캠 연결
-        vision.start()
-
         # 비전 모델 준비
         try:
             vision.warmup()
@@ -57,36 +51,85 @@ def main():
                 speaking(mini)
 
                 speak(
-                    "안녕하세요. 자취생활 도우미 리치입니다."
+                "안녕하세요. 자취생활 도우미 리치입니다. "
+                "날씨 정보, 분리수거, 요리 레시피를 "
+                "도와드릴 수 있어요. 무엇을 도와드릴까요?"
                 )
 
                 while True:
 
-                    # 1. 음성 인식
-                    listening(mini)
-
+                    print("[음성 명령 대기]")
                     user_text = listen()
 
                     if not user_text:
                         continue
 
-                    print("나:", user_text)
-
-
-                    # 2. 질문 의도 분류
-                    thinking(mini)
+                    print(f"사용자: {user_text}")
 
                     try:
 
-                        intent = route_intent(
-                            user_text,
-                            recipe,
-                            vision,
-                            classify_intent
-                        )
+                        normalized = "".join(user_text.split()).strip("?!.,。")
+
+                        recycle_requests = {
+                            "분리수거",
+                            "분리배출",
+                            "분리수거도와줘",
+                            "분리수거좀도와줘",
+                            "분리배출도와줘",
+                            "분리배출좀도와줘",
+                            "유리수거도와줘",
+                            "쓰레기분리수거도와줘",
+                            "분리수거할래",
+                            "분리배출할래"
+                        }
+
+                        recipe_requests = {
+                            "레시피",
+                            "레시피알려줘",
+                            "레시피추천해줘",
+                            "요리추천해줘",
+                            "요리도와줘",
+                            "요리할래",
+                            "뭐해먹지",
+                            "뭐먹지"
+                        }
+
+                        force_camera = normalized in recycle_requests
+
+                        # 분리수거 요청
+                        if force_camera:
+
+                            intent = "RECYCLE"
+
+                        # 레시피 요청
+                        elif normalized in recipe_requests:
+
+                            speaking(mini)
+
+                            speak("냉장고에 어떤 재료가 있나요?")
+
+                            idle(mini)
+
+                            user_text = listen()
+
+                            if not user_text:
+                                continue
+
+                            print(f"보유 재료: {user_text}")
+
+                            intent = "RECIPE"
+
+                        # 기존 의도 분류
+                        else:
+
+                            intent = route_intent(
+                                user_text,
+                                recipe,
+                                vision,
+                                classify_intent
+                            )
 
                         print("질문 의도:", intent)
-
 
                         # 3. 프로그램 종료
                         if intent == "EXIT":
@@ -116,21 +159,47 @@ def main():
                             "RECYCLE"
                         ):
 
-                            result = vision.respond(
-                                user_text
+                            if intent == "RECYCLE":
+                                guide = (
+                                    "네, 알겠습니다. "
+                                    "분리배출할 물건을 웹캠에 비춰주세요."
+                                )
+
+                            else:
+                                guide = (
+                                    "네, 알겠습니다. "
+                                    "인식할 물건을 웹캠에 비춰주세요."
+                                )
+
+                            def announce():
+                                speaking(mini)
+                                speak(guide)
+                                idle(mini)
+
+                            result = vision.request(
+                                text=user_text,
+                                intent=intent,
+                                announce=announce,
+                                force_camera=force_camera
                             )
 
-                            answer = result["speech"]
+                            if result is None:
 
-                            print(
-                                "비전 결과:",
-                                result["data"]
-                            )
+                                answer = "물체 인식을 종료했어요."
 
-                            print(
-                                "추천 동작:",
-                                result["motion"]
-                            )
+                            else:
+
+                                answer = result["speech"]
+
+                                print(
+                                    "비전 결과:",
+                                    result["data"]
+                                )
+
+                                print(
+                                    "추천 동작:",
+                                    result["motion"]
+                                )
 
 
                         # 6. 레시피
@@ -205,7 +274,6 @@ def main():
     finally:
 
         vision.close()
-
 
 if __name__ == "__main__":
 
