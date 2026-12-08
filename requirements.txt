@@ -1,0 +1,11 @@
+reachy-mini[mujoco]==1.15.1
+numpy
+requests
+python-dotenv
+sounddevice
+pyttsx3
+ollama
+opencv-python
+ultralytics
+pillow
+scipy
