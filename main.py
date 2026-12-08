@@ -1,23 +1,23 @@
 from reachy_mini import ReachyMini
-from stt import listen
-from tts import speak
-from wheather import get_weather
-from llm import (
+from speech.stt import listen
+from speech.tts import speak
+from services.wheather import get_weather
+from core.llm import (
     chat,
     classify_intent,
     extract_location
 )
 
-from motion import (
+from robot.motion import (
     listening,
     thinking,
     speaking,
     idle
 )
 
-from vision_service import VisionService
-from recipe_service import RecipeService
-from router import route_intent
+from services.vision_service import VisionService
+from services.recipe_service import RecipeService
+from core.router import route_intent
 
 
 def main():

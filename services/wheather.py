@@ -1,6 +1,6 @@
 import os
 import requests
-from regions import get_region_coordinates
+from utils.regions import get_region_coordinates
 from datetime import datetime, timedelta
 from dotenv import load_dotenv
 

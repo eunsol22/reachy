@@ -7,7 +7,7 @@ from threading import Thread, Lock
 from concurrent.futures import ThreadPoolExecutor
 
 VISION_DIR = (
-    Path(__file__).resolve().parent / "reachy_vision"
+    Path(__file__).resolve().parent.parent / "reachy_vision"
 )
 
 if str(VISION_DIR) not in sys.path:

@@ -10,7 +10,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 
-load_dotenv(Path(__file__).resolve().parent / ".env")
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 
 CLOVA_INVOKE_URL = os.getenv("CLOVA_INVOKE_URL")
@@ -20,7 +20,7 @@ SAMPLE_RATE = 16000
 DURATION = 5
 
 
-# 1. 음성 데이터를 WAV 형식으로 변환
+# 음성 데이터를 WAV 형식으로 변환
 def convert_to_wav(audio):
 
     buffer = io.BytesIO()
@@ -36,7 +36,7 @@ def convert_to_wav(audio):
     return buffer.getvalue()
 
 
-# 2. CLOVA Speech API 호출
+# CLOVA Speech API 호출
 def recognize_speech(wav_data):
 
     if not CLOVA_INVOKE_URL or not CLOVA_SECRET_KEY:
@@ -91,7 +91,7 @@ def recognize_speech(wav_data):
         return ""
 
 
-# 3. 마이크 녹음 및 음성 인식
+# 마이크 녹음 및 음성 인식
 def listen():
 
     print("듣고 있어요...", flush=True)
@@ -142,7 +142,7 @@ def listen():
         return ""
 
 
-# 4. 단독 실행 테스트
+# 단독 실행 테스트
 if __name__ == "__main__":
 
     if not CLOVA_INVOKE_URL or not CLOVA_SECRET_KEY:

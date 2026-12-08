@@ -1,4 +1,4 @@
-from vision_service import VisionService
+from services.vision_service import VisionService
 
 vision = VisionService()
 
